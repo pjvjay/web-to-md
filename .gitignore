@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.cache/
+*.log
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+**/*Zone.Identifier
+
+# Claude
+.claude/
+.claude-trace/
+*.log.jsonl
+
+# Test artifacts
+.coverage
+
